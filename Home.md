@@ -30,12 +30,13 @@ Loads a file that was obfuscated with HWObfuskatorSkript as if it was a regular 
 
 <details><summary>Effect:</summary>
 
-`load hwobfuscate skript file is %string% by power %number%`
+* `load hwobfuscate skript file is %string% by power %number%`
+
+</details>
 
 <details><summary>Example:</summary>
 
-</details>
-`load hwobfuscate skript file is "plugins\Skript\scripts\hw_obf.sk" by power 20`
+* `load hwobfuscate skript file is "plugins\Skript\scripts\hw_obf.sk" by power 20`
 
 </details>
 
@@ -51,6 +52,7 @@ Loads a file that was obfuscated with HWObfuskatorSkript as if it was a regular 
 
 <details><summary>obfuscate.sk</summary>
 
+    #<text> is name file to use
     command /obfuscatefile [<text>]:
         trigger:
             hwobfuscate skript file "plugins\Skript\scripts\%arg-1%.sk" to "plugins\Skript\scripts\%arg-1%_obf.sk" with power 20
