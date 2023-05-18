@@ -11,36 +11,45 @@ Inspired by: Wildfuskator
 ## How to Obfuscates a script
 Obfuscates a script into another file that's loadable via the load hwobfuscate skript file is effect. Keep in mind that the power you obfuscate the file by will also be the one you need to input when you load that file.
 
-* **Effect:**
+<details><summary>Effect:</summary>
 
-`hwobfuscate skript file %string% to %string% with power %number%`
+* `hwobfuscate skript file %string% to %string% with power %number%`
 
-* **Example:**
+</details>
 
-`hwobfuscate skript file "plugins\Skript\scripts\hw.sk" to "plugins\Skript\scripts\hw_obf.sk" with power 20`
+<details><summary>Example:</summary>
 
+* `hwobfuscate skript file "plugins\Skript\scripts\hw.sk" to "plugins\Skript\scripts\hw_obf.sk" with power 20`
+
+</details>
 
 ***
 
 ## How to Load a script Obfuscates 
 Loads a file that was obfuscated with HWObfuskatorSkript as if it was a regular Skript file. The power number should be the same as when it was obfuscated.
 
-* **Effect:**
+<details><summary>Effect:</summary>
+
 `load hwobfuscate skript file is %string% by power %number%`
 
-* **Example:**
+<details><summary>Example:</summary>
+
+</details>
 `load hwobfuscate skript file is "plugins\Skript\scripts\hw_obf.sk" by power 20`
 
+</details>
 
 ***
 
 ## Example a Skript to Use
-welcome.sk
+<details><summary>welcome.sk</summary>
 
     on join:
         broadcast "Welcome %player% to Join Server!!"
 
-obfuscate.sk
+</details>
+
+<details><summary>obfuscate.sk</summary>
 
     command /obfuscatefile [<text>]:
         trigger:
@@ -49,6 +58,8 @@ obfuscate.sk
     command /obfuscateload [<text>]:
         trigger:
             load hwobfuscate skript file is "plugins\Skript\scripts\%arg-1%_obf.sk" by power 20
+
+</details>
 
 To obfuscate the `welcome.sk` file, use the `/obfuscatefile welcome` command. After that you will get a file. `welcome_obf.sk` came
 
