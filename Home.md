@@ -12,9 +12,11 @@ Inspired by: Wildfuskator
 Obfuscates a script into another file that's loadable via the load hwobfuscate skript file is effect. Keep in mind that the power you obfuscate the file by will also be the one you need to input when you load that file.
 
 * **Effect:**
+
 `hwobfuscate skript file %string% to %string% with power %number%`
 
 * **Example:**
+
 `hwobfuscate skript file "plugins\Skript\scripts\hw.sk" to "plugins\Skript\scripts\hw_obf.sk" with power 20`
 
 
