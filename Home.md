@@ -33,6 +33,21 @@ Loads a file that was obfuscated with HWObfuskatorSkript as if it was a regular 
 ***
 
 ## Example a Skript to Use
-JoinWelcome.sk
-`on join:> 
-    broadcast "Welcome %player% to Join Server!!"`
+welcome.sk
+
+    on join:
+        broadcast "Welcome %player% to Join Server!!"
+
+obfuscate.sk
+
+    command /obfuscatefile [<text>]:
+        trigger:
+            hwobfuscate skript file "plugins\Skript\scripts\%arg-1%.sk" to "plugins\Skript\scripts\%arg-1%_obf.sk" with power 20
+
+    command /obfuscateload [<text>]:
+        trigger:
+            load hwobfuscate skript file is "plugins\Skript\scripts\%arg-1%_obf.sk" by power 20
+
+To obfuscate the `welcome.sk` file, use the `/obfuscatefile welcome` command. After that you will get a file. `welcome_obf.sk` came
+
+If you want to load the file `welcome_obf.sk` Just use the command `/obfuscateload welcome`
